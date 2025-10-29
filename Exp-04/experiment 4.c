@@ -9,7 +9,7 @@ int main(void) {
     #pragma omp parallel
     {
         int tid = omp_get_thread_num();
-        printf("Thread %d says: Meet\n", tid);
+        printf("Thread %d says: Satya\n", tid);
     }
     return 0;
 }
